@@ -1,0 +1,2 @@
+공용 웹 주소: https://huggingface.co/spaces/아이디/mnist-web
+깃허브 주소: https://github.com/아이디/저장소이름

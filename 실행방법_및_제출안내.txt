@@ -1,0 +1,33 @@
+[로컬 실행]
+1. 이 폴더를 PyCharm에서 연다.
+2. 터미널에서 아래 명령을 실행한다.
+   pip install -r requirements.txt
+   python app.py
+3. 터미널에 뜨는 http://127.0.0.1:7860 주소를 브라우저에서 연다.
+
+[Hugging Face 배포]
+1. https://huggingface.co 에 로그인한다.
+2. Spaces -> New Space 클릭
+3. Space name: mnist-web
+4. SDK: Gradio
+5. Hardware: CPU basic
+6. Visibility: Public
+7. Create Space 클릭
+8. 만들어진 Space 주소를 확인한다.
+   예: https://huggingface.co/spaces/아이디/mnist-web
+9. 이 폴더에서 Git으로 업로드한다.
+
+[Git 명령어 예시]
+git init
+git add .
+git commit -m "first deploy"
+git branch -M main
+git remote add hf https://huggingface.co/spaces/아이디/mnist-web
+git push hf main
+
+로그인할 때 비밀번호 대신 Hugging Face Access Token을 넣어야 할 수 있다.
+토큰은 Hugging Face 프로필 -> Settings -> Access Tokens에서 Write 권한으로 만들 수 있다.
+
+[제출 txt에 적을 내용]
+공용 웹 주소: https://huggingface.co/spaces/아이디/mnist-web
+깃허브 주소: https://github.com/아이디/저장소이름
